@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Chinesisches Mittagsmenü</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="#menues">Menüs</a>
+            <a href="#order">Bestellung</a>
+        </nav>
+    </header>
+    <!-- Hero -->
+    <div class="hero">
+        <div>
+            <h1>Chinesisches<br>Mittagsmenü</h1>
+            <p class="small-title">Zubereitet vom Sternekoch Chan Yan-tak</p>
+        </div>
+    </div>
+
+    <!-- Menüs -->
+    <section id="menues" class="menues">
+
+        <div class="section-title">
+            <h2>UNSERE MENÜS</h2>
+            <p>Wählen Sie eines unserer drei Menüs.</p>
+        </div>
+        <div class="menu-container">
+
+            <!-- Menü 1 -->
+            <article class="menu-card">
+                <div class="menu-header">
+                    <img src="./assets/peking.jpeg" alt="Himmelstempel in Peking" class="menu-image">
+                    <h3>Menü 1 – Peking</h3>
+                </div>
+                <div class="course">
+                    <div>
+                        <h4>Jiaozi</h4>
+                        <p>Teigtaschen mit Gemüse und Fleisch</p>
+                    </div>
+                </div>
+                <div class="course">
+                    <div>
+                        <h4>Peking Ente</h4>
+                        <p>mit Pfannkuchen, Gurke, Frühlingszwiebeln und Hoisin-Sauce</p>
+                    </div>
+                </div>
+                <div class="course">
+                    <div>
+                        <h4>Tanghulu</h4>
+                        <p>kandierte Früchte am Spieß</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Menü 2 -->
+            <article class="menu-card">
+                <div class="menu-header">
+                    <img src="./assets/shanghai.jpg" alt="Himmelstempel in Peking" class="menu-image">
+                    <h3>Menü 2 – Shanghai</h3>
+                </div>
+                <div class="course">
+                    <div>
+                        <h4>Xiaolongbao</h4>
+                        <p>Teigtaschen mit herzhafter Brühe</p>
+                    </div>
+                </div>
+                <div class="course">
+                    <div>
+                        <h4>Shanghai-Nudeln</h4>
+                        <p>mit geschmortem Schweinefleisch und Pak Choi</p>
+                    </div>
+                </div>
+                <div class="course">
+                    <div>
+                        <h4>Sesambällchen</h4>
+                        <p>mit süßer Bohnenfüllung</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Menü 3 -->
+            <article class="menu-card">
+                <div class="menu-header">
+                    <img src="./assets/chengdu.jpg" alt="Himmelstempel in Peking" class="menu-image">
+                    <h3>Menü 3 – Chengdu</h3>
+                </div>
+                <div class="course">
+                    <div>
+                        <h4>Mapo-Tofu-Salat</h4>
+                        <p>mit Sichuan-Pfeffer und Frühlingszwiebeln</p>
+                    </div>
+                </div>
+                <div class="course">
+                    <div>
+                        <h4>Sichuan-Rind</h4>
+                        <p>mit Gemüse, Szechuan-Pfeffer, Erdnüssen und Jasminreis</p>
+                    </div>
+                </div>
+                <div class="course">
+                    <div>
+                        <h4>Mango-Kokos-Creme</h4>
+                        <p>mit Sesam</p>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="order" class="selection">
+        <div class="selection-container">
+            <div class="section-title">
+                <h2>Ihre Bestellung</h2>
+                <p>Bitte wählen Sie ein Menü aus und geben Sie Ihre Ernährungsbesonderheiten an.
+                </p>
+            </div>
+            <form action="mailto:luca.rosenbauer@campus.hamburger-fh.de" method="post" enctype="text/plain">
+                <div class="form-grid">
+                    <div class="form-box">
+                        <h3>Menüauswahl</h3>
+                        <label for="menu">Welches Menü möchten Sie wählen?</label>
+                        <select name="menu" required>
+                            <option value="" disabled selected>Bitte Menü auswählen</option>
+                            <option value="Peking">Menü 1 – Peking</option>
+                            <option value="Shanghai">Menü 2 – Shanghai</option>
+                            <option value="Chengdu">Menü 3 – Chengdu</option>
+                            <option value="Keines der Menüs">Keines der Menüs</option>
+                        </select>
+                    </div>
+                    <div class="form-box ">
+                        <h3>Ernährungsbesonderheiten</h3>
+                        <p>Bitte wählen Sie alles Zutreffende aus:</p>
+                        <div class="form-checkbox">
+                            <label>
+                                <input type="checkbox" name="ernaehrung" value="Vegetarisch">
+                                Vegetarisch
+                            </label>
+                            <label>
+                                <input type="checkbox" name="ernaehrung" value="Vegan">
+                                Vegan
+                            </label>
+                            <label>
+                                <input type="checkbox" name="ernaehrung" value="Glutenfrei">
+                                Glutenfrei
+                            </label>
+                            <label>
+                                <input type="checkbox" name="ernaehrung" value="Laktosefrei">
+                                Laktosefrei
+                            </label>
+                            <label>
+                                <input type="checkbox" name="ernaehrung" value="Nussallergie">
+                                Nussallergie
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-box">
+                        <h3>Weitere Angaben</h3>
+                        <label for="nachricht">Weitere Wünsche oder Unverträglichkeiten</label>
+                        <textarea spellcheck="true" name="nachricht"></textarea>
+                    </div>
+                    <div class="form-box">
+                        <h3>Kontaktdaten</h3>
+                        <label for="vorname">Vorname</label>
+                        <input type="text" name="vorname" required>
+                        <br>
+                        <label for="nachname">Nachname</label>
+                        <input type="text" name="nachname" required>
+                    </div>
+                </div>
+                <button type="submit">
+                    Auswahl per E-Mail senden
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>XX00-PR3-SU1-261231</p>
+        <p>&copy; Luca Rosenbauer</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,272 @@
+/* Grundlegendes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    color: #222;
+    background: #f7f3eb;
+}
+
+h2 {
+    font-size: 32px;
+    color: #a9141a;
+}
+
+h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 55px;
+}
+
+.section-title h2 {
+    margin: 10px 0;
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+}
+
+.section-title p {
+    color: #777;
+}
+
+/* Hero Komponente */
+.hero {
+    height: 620px;
+    line-height: 5%;
+    display: flex;
+    align-items: center;
+    padding: 80px 100px;
+    color: white;
+    background:
+        linear-gradient(90deg,
+            rgba(0, 0, 0, 0.95) 0%,
+            rgba(0, 0, 0, 0.78) 45%,
+            rgba(0, 0, 0, 0.25) 100%), url("assets/china_restaurant.jpg");
+    background-size: cover;
+    background-position: center;
+    h1 {
+        margin: 18px 0;
+        font-family: "Playfair Display", serif;
+        font-size: 100px;
+        line-height: 1;
+        text-transform: uppercase;
+    }
+    p {
+        max-width: 500px;
+        margin-bottom: 35px;
+        color: #b47b19;
+        line-height: 1.8;
+    }
+}
+
+header {
+    height: 80px;
+    padding: 0 100px;
+    background: black;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    color: white;
+    a {
+        color: white;
+        padding: 10px;
+    }
+    a:hover{
+        color: #b47b19;
+    }
+}
+
+/* Menü-Bereich */
+.menues {
+    padding-top: 90px;
+    padding-bottom: 50px;
+    background: #f7f3ebf2;
+}
+
+.menu-container {
+    max-width: 1300px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.menu-card {
+    position: relative;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #ddd;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.menu-card:nth-child(1) {
+    border-top: 4px solid #c51b22;
+    h3 {
+        color: #a9141a;
+    }
+}
+
+.menu-card:nth-child(2) {
+    border-top: 4px solid #284d78;
+    h3 {
+        color: #284d78;
+    }
+}
+
+.menu-card:nth-child(3) {
+    border-top: 4px solid #d39a2e;
+    h3 {
+        color: #b47b19;
+    }
+}
+
+.menu-header {
+    padding: 30px 25px;
+    text-align: center;
+    border-bottom: 1px solid gray;
+}
+
+.menu-image {
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+}
+
+.course {
+    display: flex;
+    padding: 25px;
+    border-bottom: 1px solid gray;
+    justify-content: center;
+    text-align: center;
+}
+
+.course h3 {
+    margin-bottom: 5px;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.course p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.selection {
+    padding: 80px 6%;
+    background: white;
+}
+
+.selection-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.selection h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+}
+
+/* Formular */
+form h3{
+    color: #a9141a;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.form-box{
+    padding: 30px;
+    border: 1px solid #ddd;
+    background: #fafafa;
+}
+
+.form-checkbox{
+ display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 20px;
+    input{
+        cursor: pointer;
+    }
+}
+
+textarea {
+    width: 100%;
+    min-height: 140px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    resize: vertical;
+    outline: none;
+}
+
+textarea:focus {
+    border-color: #c51b22;
+}
+
+input[type="text"]{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    outline: none;
+}
+
+input[type="text"]:focus {
+    border-color: #c51b22;
+}
+
+input[type="checkbox"] {
+   accent-color: #c51b22;
+}
+
+select{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    outline: none;
+}
+
+select:focus {
+    border-color: #c51b22;
+}
+
+button {
+    display: block;
+    margin: 30px auto 0;
+    padding: 16px 35px;
+    border: none;
+    background: #c51b22;
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #090909;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 35px;
+    background: #c51b22;
+    color: white;
+    font-size: 13px;
+}
