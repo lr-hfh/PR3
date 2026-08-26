@@ -25,13 +25,12 @@
     <div class="hero">
         <div>
             <h1>Chinesisches<br>Mittagsmenü</h1>
-            <p class="small-title">Zubereitet vom Sternekoch Chan Yan-tak</p>
+            <p>Zubereitet vom Sternekoch Chan Yan-tak</p>
         </div>
     </div>
 
     <!-- Menüs -->
     <section id="menues" class="menues">
-
         <div class="section-title">
             <h2>UNSERE MENÜS</h2>
             <p>Wählen Sie eines unserer drei Menüs.</p>
@@ -118,6 +117,7 @@
         </div>
     </section>
 
+    <!-- Menü Auswahl -->
     <section id="order" class="selection">
         <div class="selection-container">
             <div class="section-title">
@@ -166,16 +166,18 @@
                     </div>
                     <div class="form-box">
                         <h3>Weitere Angaben</h3>
-                        <label for="nachricht">Weitere Wünsche oder Unverträglichkeiten</label>
-                        <textarea spellcheck="true" name="nachricht"></textarea>
+                        <label for="unvertraeglichkeiten">Weitere Unverträglichkeiten</label>
+                        <input type="text" spellcheck="true" name="unvertraeglichkeiten" placeholder="Histaminintoleranz">
+                        <label for="nachricht">Wünsche, Anmerkungen</label>
+                        <input type="text" spellcheck="true" name="nachricht" placeholder="extra scharf">
                     </div>
                     <div class="form-box">
                         <h3>Kontaktdaten</h3>
                         <label for="vorname">Vorname</label>
-                        <input type="text" name="vorname" required>
+                        <input type="text" name="vorname" placeholder="Max" required>
                         <br>
                         <label for="nachname">Nachname</label>
-                        <input type="text" name="nachname" required>
+                        <input type="text" name="nachname" placeholder="Mustermann" required>
                     </div>
                 </div>
                 <button type="submit">
